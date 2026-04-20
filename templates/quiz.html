@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+</head>
+<body>
+
+<h2>Quiz</h2>
+
+<form action="/submit_quiz" method="post">
+
+{% for q in questions %}
+    <div style="margin-bottom:20px;">
+        <b>{{ q.id }}. {{ q.question }}</b><br>
+
+        <input type="radio" name="{{ q.id }}" value="{{ q.option1 }}"> {{ q.option1 }}<br>
+        <input type="radio" name="{{ q.id }}" value="{{ q.option2 }}"> {{ q.option2 }}<br>
+        <input type="radio" name="{{ q.id }}" value="{{ q.option3 }}"> {{ q.option3 }}<br>
+        <input type="radio" name="{{ q.id }}" value="{{ q.option4 }}"> {{ q.option4 }}<br>
+    </div>
+{% endfor %}
+
+<button type="submit">Submit Quiz</button>
+
+</form>
+
+</body>
+</html>

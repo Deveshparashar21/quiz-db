@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Questions</title>
+</head>
+<body>
+
+<h2>All Questions</h2>
+
+{% for q in questions %}
+    <div style="margin-bottom:20px;">
+        <b>{{ q.id }}. {{ q.question }}</b><br>
+
+        A. {{ q.option1 }}<br>
+        B. {{ q.option2 }}<br>
+        C. {{ q.option3 }}<br>
+        D. {{ q.option4 }}<br>
+    </div>
+{% endfor %}
+
+<a href="/">⬅ Back to Add Question</a>
+
+</body>
+</html>
